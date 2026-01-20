@@ -1,0 +1,7 @@
+{
+  "name": "DI04-TE-Practica",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
