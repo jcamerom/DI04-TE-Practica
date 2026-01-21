@@ -8,6 +8,8 @@ import { Component } from '@angular/core';
 })
 export class Tab2Page {
 
+  public nombreTab: string = "tab2";
+
   constructor() {}
 
 }

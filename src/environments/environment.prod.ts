@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: false,
+  apikey: 'APY_KEY_PROD'
 };
